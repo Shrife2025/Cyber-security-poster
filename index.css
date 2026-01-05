@@ -1,0 +1,133 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: #190238;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+}
+.cover{
+    width: 400px;
+    height: 50px;
+    background-color: #4a7dff82;
+    border: 3px solid #190238;
+    position: relative;
+    border-radius: 10px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+        animation: trans2 0.6s linear 1 2s alternate forwards;
+
+}
+.box{
+    width: 300px;
+    height:300px;
+    background: #4a7dff82;
+    backdrop-filter: blur(100px);
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    position: relative;
+}
+.cover::before{
+    content: "";
+    height: 45px;
+    background: #d5aa45;
+    width: 50px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.box::before{
+    content: "";
+    height: 100%;
+    background: #d5aa45;
+    width: 50px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.box::after{
+    content: "";
+    height: 100%;
+    background: #d5aa45;
+    width: 50px;
+    position: absolute;
+    top: -40%;
+    left: 42%;
+    transform: rotate(90deg) ;
+}
+@keyframes trans2{
+    100%{
+       transform: translateY(-1000px);
+    }
+}
+img{
+    width: 100px;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    z-index: -1;
+        animation: trans 2s linear 1 6s  alternate forwards;
+animation: trans 2s linear 1 s  alternate forwards;
+}
+h3{
+     font-family: "Great Vibes", cursive;
+      font-size: em;
+      color: #d49b27;
+      margin-bottom: 10px;
+}
+@keyframes trans{
+    100%{
+       transform: translateY(-200px);
+       font-size: 20px;
+    }
+}
+
+/* .circle{
+    width: 300px;
+    height: 300px;
+    animation-iteration-count: 2;
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: rotate 2s linear  alternate forwards;
+    
+}
+
+.circle .left{
+    width: 400px;
+    height: 200px;
+    background: #d5aa45;
+        animation: trans2 2s linear 1 2s alternate forwards;
+        border-top-left-radius: 400px;
+        border-bottom-left-radius: 400px;
+
+}
+.circle .right{
+      border-top-right-radius: 400px;
+        border-bottom-right-radius: 400px;
+    width: 400px;
+    height: 200px;
+    background: #4a7dff;
+    animation: trans 2s linear 1 2s alternate forwards;
+
+}
+@keyframes rotate{
+    100%{
+       transform: rotate(360deg);
+    }
+}
+
+
+} */

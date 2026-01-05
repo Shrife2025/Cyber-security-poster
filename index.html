@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Orbitron", sans-serif;
+      }
+
+      body {
+        width: 100%;
+        height: 100vh;
+        background: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      section {
+        position: relative;
+        border: 10px solid #fff;
+        width: 29.7cm;
+        height: 42cm;
+        background: conic-gradient(
+          #183e55 0deg 120deg,
+          #016f6d 120deg 240deg,
+          #2c2c2c 240deg 360deg
+        );
+      }
+
+      #sec {
+        width: 400px;
+        border-radius: 20px;
+        margin: 20px;
+      }
+
+      .logos {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      .img {
+        width: 500px;
+        background-color: #fff;
+        padding: 10px;
+        height: 150px;
+        margin: 10px 0;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        border-top-right-radius: 50px;
+        border-bottom-right-radius: 50px;
+      }
+
+      span {
+        font-size: 30px;
+        width: 60%;
+      }
+
+      h1 {
+        color: #fff;
+        font-weight: 900;
+        position: absolute;
+        right: 350px;
+        font-size: 70px;
+        top: 200px;
+        width: 500px;
+      }
+
+      .pr {
+        position: absolute;
+        bottom: 0;
+        height: 420px;
+        width: 100%;
+        padding: 20px;
+      }
+
+      h3 {
+        font-size: 50px;
+        text-align: center;
+        color: #fff;
+      }
+
+      .presenters {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-top: 40px;
+      }
+
+      .presenters h4 {
+        font-size: 22px;
+        color: #fff;
+        font-weight: 300;
+      }
+
+      .event-info {
+        margin: 40px auto 0;
+        width: 70%;
+        background: rgba(0, 0, 0, 0.35);
+        border-radius: 25px;
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        backdrop-filter: blur(6px);
+      }
+
+      .event-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        font-size: 22px;
+        color: #fff;
+      }
+
+      .event-row i {
+        color: #00e5ff;
+        font-size: 26px;
+        text-shadow: 0 0 5px #00e5ff, 0 0 10px #b100ff;
+      }
+
+      .event-row span {
+        font-size: 22px;
+        width: auto;
+      }
+      .img img{
+        width: 110px;
+      }
+      #info{
+        position: absolute;
+        right: -40px;
+      }
+    @media print {
+  button {
+    display: none !important;
+  }
+}
+
+    </style>
+
+    <title>Event Poster</title>
+  </head>
+
+  <body>
+    <section>
+      <img src="security.png" id="sec" />
+
+      <div class="logos">
+        <div class="img">
+          <span>AAST</span><img src="/aast.png" />
+        </div>
+        <div class="img">
+          <span>Sphinx</span><img src="/sta.png" />
+        </div>
+        <div class="img">
+          <span>8 Bit</span><img src="/8bit.png" />
+        </div>
+        <div class="img">
+          <span>Tech Team</span><img src="/tech.png" />
+        </div>
+      </div>
+
+      <h1 id="info">Facts Of Cyber Security</h1>
+
+      <div class="pr">
+        <h3>Presented by</h3>
+
+        <div class="presenters">
+          <h4>Eng. Ahmed Walid</h4>
+          <h4>Eng. Ahmed Abo Samra</h4>
+          <h4>Eng. Omar Walid</h4>
+        </div>
+
+        <div class="event-info">
+          <div class="event-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Elpharsy Room</span>
+          </div>
+
+          <div class="event-row">
+            <i class="fa-solid fa-calendar-days"></i>
+            <span>24 / 12 / 2025</span>
+
+            <i class="fa-solid fa-clock"></i>
+            <span>2:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <button onclick="window.print()" style="position: fixed; bottom: 0;">Print</button>
+  </body>
+</html>
